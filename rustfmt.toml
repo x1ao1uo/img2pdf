@@ -1,0 +1,5 @@
+# 显式化格式化口径，避免本地配置漂移；均为 rustfmt 默认值，不改变现有排版。
+edition = "2024"
+max_width = 100
+hard_tabs = false
+tab_spaces = 4

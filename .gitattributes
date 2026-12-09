@@ -1,0 +1,28 @@
+# 行尾策略：源码/脚本文本在仓库内一律 LF，避免 Windows CRLF 事故（清单 I 类：必需）。
+# 二进制资产不走行尾转换。
+* text=auto
+*.sh   text eol=lf
+*.rs   text eol=lf
+*.toml text eol=lf
+*.md   text eol=lf
+*.yml  text eol=lf
+*.yaml text eol=lf
+*.json text eol=lf
+*.ps1  text eol=crlf
+*.bat  text eol=crlf
+*.cmd  text eol=crlf
+
+*.dll binary
+*.lib binary
+*.exe binary
+*.pdb binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
+*.zip binary
+*.7z binary
+*.gz binary
+*.pdf binary
+*.aar binary
+*.jar binary

@@ -1,0 +1,13 @@
+# gitleaks v8 配置（清单 H 类：强烈建议）。
+# 继承内置规则集（GitHub/AWS/私钥/口令模式），只豁免构建产物目录。
+[extend]
+useDefault = true
+
+[allowlist]
+description = "构建产物与第三方依赖目录不参与扫描"
+paths = [
+  '''(^|/)target/''',
+  '''(^|/)node_modules/''',
+  '''(^|/)build/''',
+  '''(^|/)dist/''',
+]

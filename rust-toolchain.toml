@@ -1,0 +1,6 @@
+# 锁定稳定工具链，保证换机/CI 构建可复现（清单 A 类：必需）。
+# 只声明 stable；升级工具链请改本文件并同步验证，不要依赖各人本地默认。
+[toolchain]
+channel = "stable"
+components = ["rustfmt", "clippy"]
+profile = "default"
