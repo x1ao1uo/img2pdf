@@ -250,7 +250,8 @@ if [[ -f "$workspace_root/deny.toml" ]]; then
     printf '\n----- cargo deny check -----\n'
     if ! "$cargo_bin" deny check; then
         echo "cargo deny online fetch failed; retrying with cached advisory database" >&2
-        "$cargo_bin" deny --disable-fetch check ||
+        # cargo-deny 0.22 起 --disable-fetch 被移除，离线模式是全局选项 --offline
+        "$cargo_bin" deny --offline check ||
             fail "cargo deny found violations (see above)"
     fi
 fi
