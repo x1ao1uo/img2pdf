@@ -17,7 +17,7 @@ image = { version = "0.25.10", default-features = false, features = ["jpeg", "pn
 chrono = "0.4.45"
 
 [dev-dependencies]
-lopdf = { version = "=0.47.0", default-features = false }
+lopdf = { version = "=0.48.0", default-features = false }
 
 [lints]
 # 集中声明 lint 级别占位；按需在此追加 [lints.clippy] / [lints.rust]。
