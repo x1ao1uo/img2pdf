@@ -678,9 +678,9 @@ checksum = "439ee305def115ba05938db6eb1644ff94165c5ab5e9420d1c1bcedbba909391"
 
 [[package]]
 name = "printpdf"
-version = "0.13.1"
+version = "0.13.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "169747e0aaf33067fd203998bc2ea01cf4a1c85c40dd3785b2739d6b764f1037"
+checksum = "573ea2d0865813b63320a30b716bb53e54a17f79e4f761f16360f5211261d22f"
 dependencies = [
  "allsorts-azul",
  "base64",
